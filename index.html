@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Calculator ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>💕 Love Calculator 💕</h1>
+            <p class="subtitle">Discover your love compatibility percentage!</p>
+        </header>
+
+        <main>
+            <div class="calculator-section">
+                <form id="loveForm">
+                    <div class="input-group">
+                        <label for="name1">Your Name:</label>
+                        <input type="text" id="name1" placeholder="Enter first name" required>
+                    </div>
+                    <div class="heart-divider">❤️</div>
+                    <div class="input-group">
+                        <label for="name2">Partner's Name:</label>
+                        <input type="text" id="name2" placeholder="Enter second name" required>
+                    </div>
+                    <button type="submit" class="calculate-btn">Calculate Love 💖</button>
+                </form>
+            </div>
+
+            <div id="results" class="results hidden">
+                <div class="result-card">
+                    <h2>Love Compatibility</h2>
+                    <div class="percentage-display">
+                        <span id="percentage">0</span>%
+                    </div>
+                    <div id="compatibility-message" class="compatibility-message"></div>
+                    
+                    <div class="features-breakdown">
+                        <h3>Love Features:</h3>
+                        <div class="feature-item">
+                            <span class="feature-label">Friendship:</span>
+                            <span id="friendship" class="feature-value">0%</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-label">Romance:</span>
+                            <span id="romance" class="feature-value">0%</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-label">Trust:</span>
+                            <span id="trust" class="feature-value">0%</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-label">Passion:</span>
+                            <span id="passion" class="feature-value">0%</span>
+                        </div>
+                    </div>
+
+                    <button id="shareBtn" class="share-btn">📋 Copy Result</button>
+                </div>
+            </div>
+
+            <div class="history-section">
+                <div class="section-header">
+                    <h2>📜 Calculation History</h2>
+                    <button id="clearHistory" class="clear-btn">Clear History</button>
+                </div>
+                <div id="historyList" class="history-list">
+                    <p class="no-history">No calculations yet. Calculate your love percentage above!</p>
+                </div>
+            </div>
+
+            <div class="stats-section">
+                <h2>📊 Usage Statistics</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-value" id="totalCalculations">0</div>
+                        <div class="stat-label">Total Calculations</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="mostCommonName">-</div>
+                        <div class="stat-label">Most Common Name</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="averagePercentage">0%</div>
+                        <div class="stat-label">Average Love %</div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
